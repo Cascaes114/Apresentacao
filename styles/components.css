@@ -1,0 +1,34 @@
+.pointer{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    width: 2rem;
+    aspect-ratio: 1;
+        background: conic-gradient(
+        from 0deg at center,
+        #fbfbfc,
+        #1e07e6,
+        #fbfbfc);
+    filter: blur(10px);
+    border: 1px solid transparent;
+    border-radius: 100%;
+    pointer-events: none;
+
+    transform: translate3d(var(--x, 0), var(--y,0), 0) translate(-35%, -20%);
+
+    transition: 0.2s ease-out;
+}
+#theme{
+    background-color: var(--bg);
+    border-radius: 50%;
+    border: 1px solid white;
+    width: 30px;
+    height: 30px;
+    margin: 24px;
+    float: right;
+}
+#theme:hover{
+    transition: ease-in 0.1s;
+    transform: scale(1.2);
+}
